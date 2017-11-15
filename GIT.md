@@ -3,6 +3,19 @@ Git - Ferramenta para controle de versão
 # instalar o git no sistema linux
 # sudo apt-get install openssl git-core
 
+`Ao instalar o Git, um script de ajuda que completa os comandos do Git no terminal é instalado, juntamente com um script que demonstra na linha de comando se estamos em um diretório que é um projeto rastreado pelo Git. Para ativá-los, é necessário modificar o arquivo de perfil do prompt de comando. Normalmente esse arquivo encontra-se na pasta home do usuário e chama-se .bash_profile (em alguns casos .bashrc ou .zshrc).
+
+Caso nenhum dos arquivos citados exista, crie-o; caso exista, adicione as seguintes linhas ao final dele:
+
+if [ -f /etc/bash_completion.d/git ]; then
+    . /etc/bash_completion.d/git
+fi
+GIT_PS1_SHOWDIRTYSTATE=true
+
+PS1='\u@\h:\w $(__git_ps1 "(%s)")\$ '
+Salve o arquivo. A partir de agora, caso estivermos em uma pasta rastreada pelo Git no prompt de comando, seremos informados. Para ativar as alterações imediatamente, execute o comando source informando o arquivo de perfil que alteramos:
+
+source ~/.bash_profile`
 
 Versões diferentes gravadas no repositório
 > git tag

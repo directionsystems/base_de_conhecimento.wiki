@@ -1,5 +1,9 @@
 Git - Ferramenta para controle de versão
 
+# instalar o git no sistema linux
+# sudo apt-get install openssl git-core
+
+
 Versões diferentes gravadas no repositório
 > git tag
 
@@ -12,3 +16,10 @@ O git blame tem a possibilidade de mostrar linha por linha
 quando foi feito o commit 
 ver a data da linha
 > git blame css/index.css
+
+Baixar o repositório do GitHub
+
+> git clone https://github.com/directionsystems/base_de_conhecimento.git
+>
+>
+>

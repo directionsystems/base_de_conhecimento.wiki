@@ -34,6 +34,6 @@ ver a data da linha
 Baixar o repositório do GitHub
 
 > git clone https://github.com/directionsystems/base_de_conhecimento.git
->
+> git clone https://github.com/jcfonsecagit/repositorio.git
 >
 >

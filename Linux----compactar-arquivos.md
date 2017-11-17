@@ -26,3 +26,5 @@ Descompactar
 
 > tar -xzf work.tar.gz
 
+Ex.: tar -xzf work.tar.gz (onde o v significa verbose para depurar o que está sendo feito na tela)
+

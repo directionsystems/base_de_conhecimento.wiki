@@ -14,3 +14,8 @@ Ler mais de um arquivo com o cat (arquivo1.txt e arquivo2.txt)
 Copiar um arquivo pra uma pasta já renomenado
 
 > mv bemvindo.txt projetos/bemvindo_outro_nome.txt
+
+Ler paramatros de vários arquivos
+Ex.: arquivo1.txt e arquivo2.txt
+
+> ls arquivo*.txt

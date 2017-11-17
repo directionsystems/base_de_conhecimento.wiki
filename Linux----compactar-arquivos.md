@@ -11,4 +11,9 @@ Descompactar uma arquivo .zip
 > unzip work.zip
 
 ------------------------------------------------------------------------------------
+Usando o TAR
+Compactar
+> tar -cz workspace > work.tar.gz
 
+Descompactar
+> tar -xz < work.tar.gz

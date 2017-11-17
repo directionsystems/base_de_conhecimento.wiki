@@ -17,3 +17,12 @@ Compactar
 
 Descompactar
 > tar -xz < work.tar.gz
+
+------------------------------------------------------------------------------------
+Compactar 
+> tar -czf work.tar.gz workspace
+
+Descompactar
+
+> tar -xzf work.tar.gz
+

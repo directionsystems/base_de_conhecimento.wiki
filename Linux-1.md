@@ -10,3 +10,7 @@ Escrever na tela
 Ler mais de um arquivo com o cat (arquivo1.txt e arquivo2.txt)
 
 > cat arquivo*.txt
+
+Copiar um arquivo pra uma pasta já renomenado
+
+> mv bemvindo.txt projetos/bemvindo_outro_nome.txt

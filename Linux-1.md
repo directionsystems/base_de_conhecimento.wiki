@@ -6,3 +6,7 @@ Exibe o conteúdo de um arquivo no terminal com o numero de linhas do arquivo.
 Escrever na tela
 
 > echo "escreva"
+
+Ler mais de um arquivo com o cat (arquivo1.txt e arquivo2.txt)
+
+> cat arquivo*.txt

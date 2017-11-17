@@ -27,4 +27,10 @@ Descompactar
 > tar -xzf work.tar.gz
 
 Ex.: tar -xzf work.tar.gz (onde o v significa verbose para depurar o que está sendo feito na tela)
+------------------------------------------------------------------------------------
+O tar apenas compacta e para que possamos comprimir com o bzip substituímos o (-z) pelo (-j)
+
+Para criar um arquivo .tar compactado com o bzip2, substituímos o -z (de gzip) por um -j. O formato que utilizamos é o .tar.bz2.
+
+tar -cjf work.tar.bz2 workspace/
 

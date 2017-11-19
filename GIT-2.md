@@ -4,3 +4,5 @@ criar um projeto novo do git
 > mkdir curso-git
 - Fazer com que o git gerencie a pasta curso-git (entrar dentro da pasta cd curso-git)
 > git init 
+- Exibir quais arquivos o git está controlando dentro de da pasta curso-git
+> git ls-files 

@@ -15,3 +15,8 @@ ex index.html
 > git commit -m "Mensagem Criando Projeto"
 
 Obs; No comando git commit -m "Mensagem"  dar um erro pois não passamos o nome de usuário e e-mail de quem está fazendo o commmit.
+
+Para isso inserimos dois comandos: git config user.name "João Fonseca"
+git user.email "joaofonseca@gmail.com"
+e git commit -m "Mensagem"
+

@@ -35,5 +35,7 @@ Baixar o repositório do GitHub
 
 > git clone https://github.com/directionsystems/base_de_conhecimento.git
 > git clone https://github.com/jcfonsecagit/repositorio.git
->
->
+
+Para trocar de versão para a v0.1
+
+> git checkout v0.1

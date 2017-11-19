@@ -8,3 +8,8 @@ criar um projeto novo do git
 > git ls-files 
 - Mostra o status atual do repositório para o git
 > git status
+- Adicionar um arquivo ao git 
+ex index.html
+> git add index.html
+- Gravar as alterações no repositório
+> git commit -m "Mensagem Criando Projeto"

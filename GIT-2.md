@@ -6,3 +6,5 @@ criar um projeto novo do git
 > git init 
 - Exibir quais arquivos o git está controlando dentro de da pasta curso-git
 > git ls-files 
+- Mostra o status atual do repositório para o git
+> git status

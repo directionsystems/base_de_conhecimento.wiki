@@ -13,3 +13,5 @@ ex index.html
 > git add index.html
 - Gravar as alterações no repositório
 > git commit -m "Mensagem Criando Projeto"
+
+Obs; No comando git commit -m "Mensagem"  dar um erro pois não passamos o nome de usuário e e-mail de quem está fazendo o commmit.

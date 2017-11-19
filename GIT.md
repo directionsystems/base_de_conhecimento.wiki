@@ -39,3 +39,7 @@ Baixar o repositório do GitHub
 Para trocar de versão para a v0.1
 
 > git checkout v0.1
+
+Para ver as diferenças entre as versão v0.1 e v0.2
+
+> git diff v0.1 v0.2

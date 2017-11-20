@@ -27,3 +27,4 @@ Mudar de branch para p/ outra
 Para publicar a branch design
 1. Mudar para a branch: git checkout design
 2. git push origin design
+3. git push -u origin design

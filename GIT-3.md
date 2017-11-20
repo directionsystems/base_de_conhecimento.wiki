@@ -11,3 +11,7 @@ Onde origin é uma codinome padrão seguido da url
 
 > git push origin master 
 - Master é o nome na branch
+
+Criar uma branch
+
+> git branch noma_da_branch

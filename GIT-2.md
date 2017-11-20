@@ -11,6 +11,7 @@ criar um projeto novo do git
 - Adicionar um arquivo ao git 
 ex index.html
 > git add index.html
+- Para adicionar vários arquivo podemos user o comando:git add arquivo1 arquivo2
 - Gravar as alterações no repositório
 > git commit -m "Mensagem Criando Projeto"
 

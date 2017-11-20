@@ -58,3 +58,6 @@ Uma vez visto as branches remotas, como copiar uma delas para a máquina local? 
 
 - Para criar um branch remoto no repositório referente ao origin e que já seja rastreada
 > git push -u origin design
+
+- Exibir todos os branchs locais e remotos
+> git branch -a

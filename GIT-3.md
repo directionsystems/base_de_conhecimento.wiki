@@ -55,3 +55,6 @@ Uma vez visto as branches remotas, como copiar uma delas para a máquina local? 
 
 - Apagar um branch remotamente
 > git push origin --delete remotes/origin/test 
+
+- Para criar um branch remoto no repositório referente ao origin e que já seja rastreada
+> git push -u origin design

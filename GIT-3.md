@@ -6,3 +6,7 @@ Comando para checar quais repositório remoto temos na máquina local
 - Para adicionar um diretório remoto (Github)
 Onde origin é uma codinome padrão seguido da url
 > git remote add origin https://github.com/directionsystems/meu-site.git
+
+- Para publicar para o diretório remoto
+
+git push origin master 

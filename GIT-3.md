@@ -49,3 +49,6 @@ Uma vez visto as branches remotas, como copiar uma delas para a máquina local? 
 
 - Criar uma branch e já trocando para ela (onde sakal1 é o nome da branch)
 > it checkout -b sakal1
+
+- Apagar um branch
+> git branch -D sakal1

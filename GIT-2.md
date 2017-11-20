@@ -21,3 +21,5 @@ Para isso inserimos dois comandos: git config user.name "João Fonseca"
 git user.email "joaofonseca@gmail.com"
 e git commit -m "Mensagem"
 
+- Exibir todos os commits realizados em um repositório
+> git log

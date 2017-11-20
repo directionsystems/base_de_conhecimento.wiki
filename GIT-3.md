@@ -41,3 +41,8 @@ git push -u origin design
 
 - Exibir todas as branchs em um diretório remoto
 > git branch -r
+
+
+Uma vez visto as branches remotas, como copiar uma delas para a máquina local? Isso é feito passando o nome do repositório e da branch remota ao comando git branch, além de indicar o nome da branch que será criada. Mais uma vez, temos o problema de indicar o caminho entre as branches. Para este caso, a opção -t resolve.
+
+> git branch -t design origin/design

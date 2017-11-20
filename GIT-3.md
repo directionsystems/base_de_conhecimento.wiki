@@ -10,3 +10,4 @@ Onde origin é uma codinome padrão seguido da url
 - Para publicar para o diretório remoto
 
 > git push origin master 
+- Master é o nome na branch

@@ -52,3 +52,6 @@ Uma vez visto as branches remotas, como copiar uma delas para a máquina local? 
 
 - Apagar um branch
 > git branch -D sakal1
+
+- Apagar um branch remotamente
+> git push origin --delete remotes/origin/test 

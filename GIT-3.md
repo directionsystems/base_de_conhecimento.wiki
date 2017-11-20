@@ -28,3 +28,6 @@ Para publicar a branch design
 1. Mudar para a branch: git checkout design
 2. git push origin design
 3. git push -u origin design
+
+- De outro usuário que queira trabalhar com a outra branch criada, devemos executar o seguinte commando
+> git branch -t design origin/design

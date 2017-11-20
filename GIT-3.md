@@ -17,3 +17,5 @@ Criar uma branch
 > git branch noma_da_branch
 
 Exibir todas as branchs
+
+> git branch

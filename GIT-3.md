@@ -38,3 +38,6 @@ Porém, toda vez que atualizarmos tanto o nosso projeto local quanto o projeto r
 Para evitar tal trabalho, podemos indicar o caminho (track) da branch remota para a nossa branch local. Isso pode ser feito no instante em que criamos a branch remota através da opção "-u". No nosso caso, temos:
 
 git push -u origin design
+
+- Exibir todas as branchs em um diretório remoto
+> git branch -r

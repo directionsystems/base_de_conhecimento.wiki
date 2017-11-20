@@ -15,3 +15,5 @@ Onde origin é uma codinome padrão seguido da url
 Criar uma branch
 
 > git branch noma_da_branch
+
+Exibir todas as branchs

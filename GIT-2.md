@@ -25,3 +25,5 @@ e git commit -m "Mensagem"
 > git log
 Exibir os commits mais quais arquivos foram alterados podemos usar:
 > git whatchanged
+- Para ver de forma mais detalhada:
+> git whatchanged -p

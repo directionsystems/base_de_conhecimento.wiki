@@ -2,3 +2,6 @@ Para publicar um repositório em um local remoto (GitHub)
 
 Comando para checar quais repositório remoto temos na máquina local
 > git remote
+Para adicionar um diretório remoto (Github)
+Onde origin é uma codinome padrão seguido da url
+> git remote add origin https://github.com/directionsystems/meu-site.git

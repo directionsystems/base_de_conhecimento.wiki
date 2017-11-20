@@ -23,3 +23,7 @@ Exibir todas as branchs
 Mudar de branch para p/ outra
 
 > git checkout nome_da_branch
+
+Para publicar a branch design
+1. Mudar para a branch: git checkout design
+2. git push origin design

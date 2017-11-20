@@ -19,3 +19,7 @@ Criar uma branch
 Exibir todas as branchs
 
 > git branch
+
+Mudar de branch para p/ outra
+
+> git checkout nome_da_branch

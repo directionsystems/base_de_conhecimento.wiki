@@ -31,3 +31,10 @@ Para publicar a branch design
 
 - De outro usuário que queira trabalhar com a outra branch criada, devemos executar o seguinte commando
 > git branch -t design origin/design
+
+
+Porém, toda vez que atualizarmos tanto o nosso projeto local quanto o projeto remoto, precisaremos indicar qual o repositório e o nome da branch que a nossa branch local se refere no remoto, isto é, precisaremos digitar git pull origin design e git push origin design para atualizar os repositórios locais e remotos, respectivamente.
+
+Para evitar tal trabalho, podemos indicar o caminho (track) da branch remota para a nossa branch local. Isso pode ser feito no instante em que criamos a branch remota através da opção "-u". No nosso caso, temos:
+
+git push -u origin design

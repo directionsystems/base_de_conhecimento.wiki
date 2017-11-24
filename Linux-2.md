@@ -2,6 +2,10 @@
 
 > ps -ef
 
+- Comando para listar apenas os processos do usuário atual
+
+> ps
+
 - Matar o processo
 
 > kill numero_PID

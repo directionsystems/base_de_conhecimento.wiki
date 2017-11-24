@@ -16,3 +16,6 @@
 
 - Filtrar um arquivo com o nome 
 > cat google.txt | grep "Android"
+
+- Matar todos os processos que tem o nome
+> killall top

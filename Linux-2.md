@@ -13,3 +13,6 @@
 - Matar o processo de forma forçada
 
 > kill -9 numero_PID
+
+- Filtrar um arquivo com o nome 
+> cat google.txt | grep "Android"
